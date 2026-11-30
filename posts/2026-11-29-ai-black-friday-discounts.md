@@ -34,8 +34,6 @@ It's still early, though. Bain & Company says AI sends some retailers [up to a q
 
 Price shopping is one of the things Muse is built for. Meta's [App Store listing](https://apps.apple.com/us/app/id6760173601) says it "compares prices, tracks price drops, and alerts you the moment something you want goes on sale." A shopper can ask for an item and name a brand, a price, or availability, and Muse prepares the checkout and [shows an approval card](https://techstartups.com/2026/10/05/metas-muse-can-shop-and-check-out-for-you-and-its-already-changing-how-people-buy-online/) before anything is bought.
 
-I ran a small version of this myself: a script that checked Canadian outdoor shops for the things on my list and emailed me when one was discounted enough. The sale prices it turned up weren't that amazing. I was shopping for a Smith Vantage 2 helmet this season, and every retailer I checked had it on sale for exactly the same price, $267.99, which is 20 per cent off the regular $334.99. My guess is that the brand set the sale price and the shops followed, though I couldn't confirm it. When every store charges the same, a shopper or an agent comparing prices finds nothing.
-
 ## An Agent Doesn't Browse
 
 A door crasher only pays off once you're inside. The store loses money on the television so that you're there when you remember you also need a soundbar.
