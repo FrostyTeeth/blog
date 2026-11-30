@@ -6,7 +6,7 @@ People buying consumer goods watch prices closely. Black Friday is the yearly ex
 
 This is the first year that corporate pricing AI and shoppers' AI agents were both at work on Black Friday, although the number of people who used AI agents this year was very small. These systems work differently from old methods like the door crasher. There's a lot less emotion involved when it's time to make a decision.
 
-I'm wondering if AI is making the discounts smaller, so I looked at some historical deals and found that [TV deals from 2016](https://web.archive.org/web/20161213155221/https://www.wired.com/2016/11/black-friday-2016-tv-deals/) had LG and Samsung 4K sets at about 40 per cent off.
+I'm wondering if corporate pricing AI is making the discounts smaller, so I looked at some historical deals and found that [TV deals from 2016](https://web.archive.org/web/20161213155221/https://www.wired.com/2016/11/black-friday-2016-tv-deals/) had LG and Samsung 4K sets at about 40 per cent off.
 
 Adobe, whose analytics arm tracks online retail sales, expected TVs to [average 23 per cent off](https://www.independent.co.uk/us/money/black-friday-thanksgiving-us-retail-spending-b3092651.html) on Black Friday this year. Its figure for [last year was 24 per cent](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record), so TV discounts have barely moved in a year. NBC's guide to this year's sale calls discounts of [around 30 per cent the new norm](https://www.nbcnews.com/select/shopping/what-is-black-friday-rcna611184), and says deals of 30 to 70 per cent off are a much smaller share of what retailers offer than they were a few years ago.
 
