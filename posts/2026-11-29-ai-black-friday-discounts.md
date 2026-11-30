@@ -50,7 +50,7 @@ Retailers seem to expect the agents to get better. Amazon [blocked Muse and prom
 
 The two sets of software work against each other, and I expect that to leave less room for big discounts. The seller's software looks for the smallest discount that will still sell the product. The shopper's checks every store and waits for the lowest price.
 
-An agent can play retailers selling the same products against one another. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
+When several retailers sell the same product, an agent can compare them all and buy from the cheapest, which forces them to compete on price. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
 
 ## The Hype Did the Selling
 
