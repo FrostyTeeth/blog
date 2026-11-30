@@ -38,7 +38,7 @@ Price shopping is one of the things Muse is built for. Meta's [App Store listing
 
 A door crasher only pays off once the customer is inside. The store loses money on the television so that the customer is there when they remember they also need a soundbar.
 
-Online sales work the same way, but an agent with a shopping list buys the television and leaves without scrolling past the soundbars. Last week I wrote about [a Black Friday ad that had me filling a cart](https://steve-glen.com/blog/the-dream-cart/) for a giveaway, and it worked because I'm a person who starts to feel like he owns things once they're in the cart. An agent would have skipped the whole exercise.
+Online sales work the same way, but an agent with a shopping list buys the television and leaves without scrolling past the soundbars.
 
 There's early research on this. Researchers from Columbia and Yale [built a mock online store](https://arxiv.org/abs/2508.02630) and sent AI agents shopping in it, and their paper, which hasn't been peer reviewed yet, found that the agents "consistently penalize sponsored tags." Sponsored listings are only one kind of ad, but that one made the agents less likely to buy.
 
