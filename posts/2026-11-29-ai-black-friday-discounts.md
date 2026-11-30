@@ -48,7 +48,7 @@ The agents still make mistakes. In the same study, one model [missed the lowest 
 
 Retailers seem to expect the agents to get better. Amazon [blocked Muse and promoted its own assistant](https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/), which watches an item and buys it when the price is right. Walmart let Muse in, but on its own terms. The agent hands over the list, Walmart picks the products, and the shopper pays the same prices as on Walmart.com.
 
-Corporate AI and consumer AI are supposed to be antagonistic to each other, each seeking the best price for the side it represents. The seller's software looks for the smallest discount that will still sell the product. The shopper's checks every store and waits for the lowest price.
+Corporate AI and consumer AI are supposed to be antagonistic to each other, each seeking the best price for the side it represents.
 
 When several retailers sell the same product, an agent can compare them all and buy from the cheapest, which forces them to compete on price. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
 
