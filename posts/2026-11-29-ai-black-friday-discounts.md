@@ -6,7 +6,7 @@ People buying consumer goods watch prices closely. Black Friday is the yearly ex
 
 This is the first year that corporate pricing AI and shoppers' AI agents were both at work on Black Friday. It isn't a fair fight yet, because very few people let an agent shop for them. But these systems work differently from old methods like the door crasher. There's a lot less emotion involved when it's time to make a decision.
 
-I'm wondering if AI is making the discounts smaller. Wired's [TV deals from 2016](https://web.archive.org/web/20161213155221/https://www.wired.com/2016/11/black-friday-2016-tv-deals/) had LG and Samsung 4K sets at about 40 per cent off. Those were hand-picked deals, so they show the best of that year and not the average.
+I'm wondering if AI is making the discounts smaller. Wired's [TV deals from 2016](https://web.archive.org/web/20161213155221/https://www.wired.com/2016/11/black-friday-2016-tv-deals/) had LG and Samsung 4K sets at about 40 per cent off.
 
 Adobe, whose analytics arm tracks online retail sales, expected TVs to [average 23 per cent off](https://www.independent.co.uk/us/money/black-friday-thanksgiving-us-retail-spending-b3092651.html) on Black Friday this year. Its figure for [last year was 24 per cent](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record), so TV discounts have barely moved in a year. NBC's guide to this year's sale calls discounts of [around 30 per cent the new norm](https://www.nbcnews.com/select/shopping/what-is-black-friday-rcna611184), and says deals of 30 to 70 per cent off are a much smaller share of what retailers offer than they were a few years ago.
 
@@ -14,7 +14,7 @@ Smaller discounts aren't new, though. The trend has been going on for a few year
 
 ## Sellers Are Pricing With AI
 
-Brands from Gap to Under Armour are using AI tools to decide when and how steeply to discount, [according to five companies that sell the tools](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/ai-tools-help-brands-curb-black-friday-deals-from-clothes-to-skincare/). A brand makes the product and decides what it should cost. A retailer sells products that other stores carry too, and some companies, like Gap, do both. One of the five, Kapnova, had advised a billion-dollar beauty brand to put a skincare product on sale at 30 per cent off this Black Friday when the brand had planned 40. Its CEO, James Sun, said, "Consumers go, 'We want those discounts,' but retailers are getting smarter and smarter with AI." Gap uses a tool from Impact Analytics, whose CEO, Prashant Agrawal, said the software "generally shows you need fewer promos for less time on less products."
+Brands from Gap to Under Armour are using AI tools to decide when and how steeply to discount, [according to five companies that sell the tools](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/ai-tools-help-brands-curb-black-friday-deals-from-clothes-to-skincare/). One of the five, Kapnova, had advised a billion-dollar beauty brand to put a skincare product on sale at 30 per cent off this Black Friday when the brand had planned 40. Its CEO, James Sun, said, "Consumers go, 'We want those discounts,' but retailers are getting smarter and smarter with AI." Gap uses a tool from Impact Analytics, whose CEO, Prashant Agrawal, said the software "generally shows you need fewer promos for less time on less products."
 
 These are vendors describing their own product, but the mechanism is believable. Reuters wrote that human managers may be tempted to slash prices to clear stale inventory, while the software "has the confidence to hold its nerve," in the words of Lindsay Fisher, co-founder of the pricing platform Sparkbox. Over the past year, Reuters reported, more sportswear went on sale, but the markdowns got smaller. The average sports bra on sale was 32 per cent off its regular price, down from 36 per cent the year before.
 
@@ -54,7 +54,7 @@ So the retailer keeps control of what goes in the cart, but it can't rush an age
 
 The two sets of software work against each other, and I expect that to leave less room for big discounts. The seller's software looks for the smallest discount that will still sell the product. The shopper's checks every store and waits for the lowest price.
 
-Where that leads depends on who sets the price. A brand selling its own product decides how deep the discount goes, and comparing stores can't beat a price the brand has set. That's my guess about the helmet. Retailers selling the same products as each other are the ones an agent can play against one another. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
+An agent can play retailers selling the same products against one another. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
 
 ## The Hype Did the Selling
 
