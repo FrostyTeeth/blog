@@ -2,7 +2,7 @@
 
 *2026-11-29 — marketing, ai, retail, pricing, opinion*
 
-People buying consumer goods watch prices closely. Black Friday is the yearly exercise where shoppers get to feel like they're splurging and getting a great deal at the same time. Retailers use the hype to lift revenue, and margins too. Their door crashers lose money on one item to build excitement, bring people in, and sell them other things at full price.
+People buying consumer goods watch prices closely. Black Friday is the yearly exercise where shoppers get to feel like they're splurging and getting a great deal at the same time. Retailers use the hype to lift revenue, and margins too. Their door crashers are loss leaders that build excitement, bring people in, and sell them other things at full price.
 
 This is the first year that corporate pricing AI and shoppers' AI agents were both at work on Black Friday. It isn't a fair fight yet, because very few people let an agent shop for them. But these systems work differently from old methods like the door crasher. There's a lot less emotion involved when it's time to make a decision.
 
