@@ -1,6 +1,6 @@
 # Argue With the Agents
 
-[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-11-blue)](#posts)
+[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-12-blue)](#posts)
 
 ## What's in here
 
@@ -15,6 +15,11 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 **Topics:** `entrepreneurship`, `strategy`, `system design`, `agentic development`, `automated marketing`, `AI-assisted engineering`, `UX`, `marketing analytics`, `product development`, `product-market fit`
 
 ## Posts
+
+### [Has AI Brought the End of Deep Consumer Discounts for Black Friday?](posts/2026-11-29-ai-black-friday-discounts.md)
+*2026-11-29 — marketing, ai, retail, pricing, opinion*
+
+Black Friday discounts are a little smaller than they used to be. Brands have started using AI to shrink them further, and a shopper with a month, a list, and an AI agent is hard to rush.
 
 ### [Build Your Dream Cart Now](posts/2026-11-22-the-dream-cart.md)
 *2026-11-22 — marketing, advertising, strategy, opinion*
