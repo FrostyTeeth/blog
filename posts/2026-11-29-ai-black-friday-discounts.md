@@ -48,8 +48,6 @@ The agents still make mistakes. In the same study, one model [missed the lowest 
 
 Retailers seem to expect the agents to get better. Amazon [blocked Muse and promoted its own assistant](https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/), which watches an item and buys it when the price is right. Walmart let Muse in, but on its own terms. The agent hands over the list, Walmart picks the products, and the shopper pays the same prices as on Walmart.com.
 
-So the retailer keeps control of what goes in the cart, but it can't rush an agent the way it rushes a person.
-
 The two sets of software work against each other, and I expect that to leave less room for big discounts. The seller's software looks for the smallest discount that will still sell the product. The shopper's checks every store and waits for the lowest price.
 
 An agent can play retailers selling the same products against one another. Bain's consultants expect something similar from shopping agents, writing that "greater price transparency could intensify price competition and put further pressure on margins."
