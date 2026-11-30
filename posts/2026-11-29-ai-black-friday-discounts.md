@@ -36,7 +36,7 @@ Price shopping is one of the things Muse is built for. Meta's [App Store listing
 
 ## An Agent Doesn't Browse
 
-A door crasher only pays off once you're inside. The store loses money on the television so that you're there when you remember you also need a soundbar.
+A door crasher only pays off once the customer is inside. The store loses money on the television so that the customer is there when they remember they also need a soundbar.
 
 Online sales work the same way, but an agent with a shopping list buys the television and leaves without scrolling past the soundbars. Last week I wrote about [a Black Friday ad that had me filling a cart](https://steve-glen.com/blog/the-dream-cart/) for a giveaway, and it worked because I'm a person who starts to feel like he owns things once they're in the cart. An agent would have skipped the whole exercise.
 
