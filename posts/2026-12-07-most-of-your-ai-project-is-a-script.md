@@ -1,4 +1,4 @@
-# Most of Your AI Project Is a Script
+# Your AI Project Starts with a Script
 
 *2026-12-07 — AI, automation, scripting, engineering, implementation*
 
