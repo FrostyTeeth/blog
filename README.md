@@ -1,6 +1,6 @@
 # Argue With the Agents
 
-[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-13-blue)](#posts)
+[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-14-blue)](#posts)
 
 ## What's in here
 
@@ -15,6 +15,11 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 **Topics:** `entrepreneurship`, `strategy`, `system design`, `agentic development`, `automated marketing`, `AI-assisted engineering`, `UX`, `marketing analytics`, `product development`, `product-market fit`
 
 ## Posts
+
+### [Most of Your AI Project Is a Script](posts/2026-12-07-most-of-your-ai-project-is-a-script.md)
+*2026-12-07 — AI, automation, scripting, engineering, implementation*
+
+Most of the steps worth automating in a business follow fixed rules, so they need a script, not an AI model. AI still earns its place around the script: designing, prototyping, writing, and reviewing it, then letting a chat agent run it through MCP.
 
 ### [Where AI Actually Fits in Your Workflow](posts/2026-12-06-which-ai-for-which-problem.md)
 *2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
