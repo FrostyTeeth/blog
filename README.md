@@ -16,10 +16,10 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 
 ## Posts
 
-### [Which AI for Which Problem](posts/2026-12-06-which-ai-for-which-problem.md)
+### [Where AI Actually Fits in Your Workflow](posts/2026-12-06-which-ai-for-which-problem.md)
 *2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
 
-Most of what gets called AI in a business is scripting, a custom-trained model, or an LLM. A five-question decision tree, worked through one engineering firm, shows which one fits each step and which problems should wait.
+Most of what gets called AI in a business is scripting, a custom-trained model, or an LLM. A five-question decision tree, worked through one engineering firm, shows where each one actually fits.
 
 ### [Has AI Brought the End of Deep Consumer Discounts for Black Friday?](posts/2026-11-29-ai-black-friday-discounts.md)
 *2026-11-29 — marketing, ai, retail, pricing, opinion*
