@@ -1,6 +1,6 @@
 # Argue With the Agents
 
-[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-12-blue)](#posts)
+[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-13-blue)](#posts)
 
 ## What's in here
 
@@ -15,6 +15,11 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 **Topics:** `entrepreneurship`, `strategy`, `system design`, `agentic development`, `automated marketing`, `AI-assisted engineering`, `UX`, `marketing analytics`, `product development`, `product-market fit`
 
 ## Posts
+
+### [Which AI for Which Problem, and Which Problems Should Wait](posts/2026-12-06-which-ai-for-which-problem.md)
+*2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
+
+Most of what gets called AI in a business is scripting, a custom-trained model, or an LLM. A five-question decision tree, worked through one engineering firm, shows which one fits each step and which problems should wait.
 
 ### [Has AI Brought the End of Deep Consumer Discounts for Black Friday?](posts/2026-11-29-ai-black-friday-discounts.md)
 *2026-11-29 — marketing, ai, retail, pricing, opinion*
