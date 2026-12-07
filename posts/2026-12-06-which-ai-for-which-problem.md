@@ -11,9 +11,9 @@ I've implemented AI in my organization's workflow and learned what works and wha
 
 Most of what gets called AI in a business is one of three kinds of automation.
 
-The first is scripting. A script is a set of rules that someone wrote down, and a computer follows them the same way every time. It doesn't use any AI, and it's often the right answer anyway.
+The first is scripting. A script is a set of rules, and a computer follows them the same way every time. It doesn't use any AI, and it's often the right answer anyway.
 
-The second is the custom-trained model, which is what people usually mean by machine learning. Nobody writes its rules, because the model works them out from past examples where you already know the right answer. It's a specialized tool for one narrow job, and it's usually predictive, estimating what comes next or flagging what doesn't fit the pattern. It can't do much until that history exists.
+The second is the custom-trained model, which is what people usually mean by machine learning. It's a specialized tool for one narrow job, and it's usually predictive, estimating what comes next or flagging what doesn't fit the pattern. It can't do much until that history exists.
 
 The third is the large language model, or LLM, the kind behind ChatGPT and Claude. An LLM arrives already trained, so it needs instructions and documents from you, but no training of its own. It can read, search, summarize, and draft, and it can offer ideas and do research before you know what you want.
 
@@ -21,7 +21,7 @@ The three fail differently. A script is wrong the same way every time, a custom-
 
 ## An Example Engineering Firm
 
-The firm I'll use as an example is a composite, organized the way most consulting engineering companies are. Call it 400 people who do engineering design and manage construction.
+The firm I'll use as an example is a composite, organized the way most consulting engineering companies are.
 
 The firm runs as a matrix. Civil, structural, mechanical, and electrical engineers each belong to a discipline, every project borrows people from several, and principals sell the work and own the client relationships. A coordinator keeps the disciplines' models lined up with each other. On the construction side, site inspectors and contract administrators work with the contractor. Most people are specialists in something narrow, and a lot of time goes into the work that connects one specialist to another.
 
@@ -39,7 +39,36 @@ The three are also links in one chain. A design conflict that coordination misse
 
 The tree below starts by breaking a task into steps, then sorts one step at a time with five questions.
 
-![Decision tree: break a task into steps, then five questions route each step to a script, an LLM, a custom-trained model, a person who decides, or not ready](images/decision-tree.png)
+```mermaid
+flowchart TD
+  accTitle: Decision tree for one step of a task
+  accDescr: Break a task into steps, then five questions route each step to exploring with an LLM, a script, AI preparing while a person decides, a custom-trained model or an LLM, and finally a small pilot or not ready yet.
+  S["Break the task into steps"]:::plain
+  Q1["1. Do you know what a good result looks like?"]:::plain
+  Q2["2. Would fixed rules handle it?"]:::plain
+  Q3["3. Costly to undo, or needs a licensed signature?"]:::plain
+  Q4["4. What goes in?"]:::plain
+  Q5["5. Enough past examples, and a quick way to check?"]:::plain
+  E1["Explore with an LLM<br/>You judge, then bring the step back"]:::blue
+  G1["Script it<br/>AI can help write it"]:::success
+  R2["AI prepares,<br/>a person decides"]:::blue
+  T3["Documents and email:<br/>an LLM"]:::plain
+  T1["Images, geometry, numbers:<br/>a custom-trained model"]:::plain
+  R3["Not ready<br/>Collect examples first"]:::danger
+  G2["Run a small pilot"]:::success
+
+  S --> Q1
+  Q1 -- yes --> Q2
+  Q1 -- no --> E1
+  Q2 -- no --> Q3
+  Q2 -- yes --> G1
+  Q3 -- no --> Q4
+  Q3 -- yes --> R2
+  Q4 --> T3 & T1
+  T3 & T1 --> Q5
+  Q5 -- no --> R3
+  Q5 -- yes --> G2
+```
 
 A green box means you can go ahead, with a script or a small pilot. A blue box means AI prepares or explores and a person makes the decision. The one red box means the step isn't ready, and the firm has examples to collect before it buys any software.
 
