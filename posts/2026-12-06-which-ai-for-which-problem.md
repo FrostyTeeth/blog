@@ -1,4 +1,4 @@
-# Which AI for Which Problem, and Which Problems Should Wait
+# Which AI for Which Problem
 
 *2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
 
