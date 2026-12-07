@@ -125,7 +125,7 @@ Then give the model more of the work a step at a time, and take each step only w
 1. List your processes and score each one on time, accuracy, turnaround, and whether it has documentation you can check a tool's output against.
 2. Take the top three and break each one into steps.
 3. Run every step through the tree, and expect many of them to leave at Question 2.
-4. Script the rule-based steps first, and use AI to help write the code.
+4. Script the rule-based steps first, and use AI to help write the code. [Most of Your AI Project Is a Script](/blog/most-of-your-ai-project-is-a-script) covers how.
 5. Pilot one AI step the way the section above describes.
 6. Pick one step that isn't ready. If nobody can say what a good result looks like, explore it with an LLM, and if the past examples are missing, start capturing them.
 
