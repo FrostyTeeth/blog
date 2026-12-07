@@ -1,4 +1,4 @@
-# Which AI for Which Problem
+# Where AI Actually Fits in Your Workflow
 
 *2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
 
