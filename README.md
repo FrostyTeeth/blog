@@ -16,7 +16,7 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 
 ## Posts
 
-### [Most of Your AI Project Is a Script](posts/2026-12-07-most-of-your-ai-project-is-a-script.md)
+### [Your AI Project Starts with a Script](posts/2026-12-07-most-of-your-ai-project-is-a-script.md)
 *2026-12-07 — AI, automation, scripting, engineering, implementation*
 
 Most of the steps worth automating in a business follow fixed rules, so they need a script, not an AI model. AI still earns its place around the script: designing, prototyping, writing, and reviewing it, then letting a chat agent run it through MCP.
