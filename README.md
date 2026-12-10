@@ -1,6 +1,6 @@
 # Argue With the Agents
 
-[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-14-blue)](#posts)
+[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-18-blue)](#posts)
 
 ## What's in here
 
@@ -46,6 +46,12 @@ When models can do the work inside a specialty, the scarce skill is seeing how t
 
 I took three asks to an executive in a one-on-one and left with two approvals. Most of what made that work happened before the meeting, in who I let into the room.
 
+### [Values Decide, the Rest Flexes](posts/2026-11-02-values-decide-the-rest-flexes.md)
+*2026-11-02 — brand-engineering, branding, AI, small-business, values*
+
+### [The Customer With Cash in Hand](posts/2026-10-25-the-customer-with-cash-in-hand.md)
+*2026-10-25 — marketing, retail, customer-value, opinion*
+
 ### [What Made the Cut When I Wrote Up 185 Agents](posts/2026-10-17-what-made-the-cut-when-i-wrote-up-185-agents.md)
 *2026-10-17 — AI, engineering, agents, claude-code, case-study, writing*
 
@@ -58,6 +64,12 @@ Tool development from field report
 *2026-10-04 — branding, AI, marketing, design-systems*
 
 Eugene Healey calls the brand engineer the newest role in marketing. Nobody agrees on a definition yet, so here are the two questions I care about more.
+
+### [Output Is Table Stakes](posts/2026-09-29-output-is-table-stakes.md)
+*2026-09-29 — AI, marketing-automation, content-strategy, opinion*
+
+### [The Expanding Circle Now Includes the Thing We Built](posts/2026-09-19-the-expanding-circle-now-includes-the-thing-we-built.md)
+*2026-09-19 — AI, ethics, veganism, alignment, opinion*
 
 ### [The Slight Touch](posts/2026-09-11-the-gesture-on-the-way-out-the-door.md)
 *2026-09-11 — craft, marketing, experience, career*
