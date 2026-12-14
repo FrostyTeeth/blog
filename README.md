@@ -1,6 +1,6 @@
 # Argue With the Agents
 
-[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-18-blue)](#posts)
+[![Site](https://img.shields.io/badge/site-steve--glen.com-black)](https://steve-glen.com)  [![Posts](https://img.shields.io/badge/posts-13-blue)](#posts)
 
 ## What's in here
 
@@ -16,15 +16,10 @@ Full posts, images, and the rest of my work live at [steve-glen.com](https://ste
 
 ## Posts
 
-### [Your AI Project Starts with a Script](posts/2026-12-07-most-of-your-ai-project-is-a-script.md)
-*2026-12-07 — AI, automation, scripting, engineering, implementation*
+### [Reliable and Intelligent: Why Custom Machine Learning Models Are Worth Building Now](posts/2026-12-13-part-2-custom-trained-models.md)
+*2026-12-13 — AI, machine-learning, engineering, implementation, automation*
 
-Most of the steps worth automating in a business follow fixed rules, so they need a script, not an AI model. AI still earns its place around the script: designing, prototyping, writing, and reviewing it, then letting a chat agent run it through MCP.
-
-### [Where AI Actually Fits in Your Workflow](posts/2026-12-06-which-ai-for-which-problem.md)
-*2026-12-06 — AI, strategy, decision-tree, engineering, implementation*
-
-Most of what gets called AI in a business is scripting, a custom-trained model, or an LLM. A five-question decision tree, worked through one engineering firm, shows where each one actually fits.
+A custom-trained machine learning model gives answers you can measure and audit, and LLMs now take a first pass at the manual work that used to make one expensive to build.
 
 ### [Has AI Brought the End of Deep Consumer Discounts for Black Friday?](posts/2026-11-29-ai-black-friday-discounts.md)
 *2026-11-29 — marketing, ai, retail, pricing, opinion*
@@ -46,12 +41,6 @@ When models can do the work inside a specialty, the scarce skill is seeing how t
 
 I took three asks to an executive in a one-on-one and left with two approvals. Most of what made that work happened before the meeting, in who I let into the room.
 
-### [Values Decide, the Rest Flexes](posts/2026-11-02-values-decide-the-rest-flexes.md)
-*2026-11-02 — brand-engineering, branding, AI, small-business, values*
-
-### [The Customer With Cash in Hand](posts/2026-10-25-the-customer-with-cash-in-hand.md)
-*2026-10-25 — marketing, retail, customer-value, opinion*
-
 ### [What Made the Cut When I Wrote Up 185 Agents](posts/2026-10-17-what-made-the-cut-when-i-wrote-up-185-agents.md)
 *2026-10-17 — AI, engineering, agents, claude-code, case-study, writing*
 
@@ -64,12 +53,6 @@ Tool development from field report
 *2026-10-04 — branding, AI, marketing, design-systems*
 
 Eugene Healey calls the brand engineer the newest role in marketing. Nobody agrees on a definition yet, so here are the two questions I care about more.
-
-### [Output Is Table Stakes](posts/2026-09-29-output-is-table-stakes.md)
-*2026-09-29 — AI, marketing-automation, content-strategy, opinion*
-
-### [The Expanding Circle Now Includes the Thing We Built](posts/2026-09-19-the-expanding-circle-now-includes-the-thing-we-built.md)
-*2026-09-19 — AI, ethics, veganism, alignment, opinion*
 
 ### [The Slight Touch](posts/2026-09-11-the-gesture-on-the-way-out-the-door.md)
 *2026-09-11 — craft, marketing, experience, career*
